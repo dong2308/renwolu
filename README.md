@@ -1,6 +1,7 @@
 # 任我录
 
 [![最新版本](https://img.shields.io/github/v/release/dong2308/renwolu)](https://github.com/dong2308/renwolu/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > 抖音 / 快手 / 虎牙 直播自动录制 + 直播间实时语音转写（AI 本地识别 · 声纹锁定主播）
 
@@ -285,4 +286,4 @@ A：GUI 默认只保留主播人声。命令行版加 `--no-filter` 可关闭声
 
 ## 许可证
 
-发布到 GitHub 前建议补充开源许可证（推荐 [MIT](https://choosealicense.com/licenses/mit/)）：在仓库根目录添加 `LICENSE` 文件即可。
+本项目采用 [MIT 许可证](LICENSE)。你可以自由使用、修改、分发，包括商业用途，但需保留版权与许可声明。
