@@ -1,0 +1,39 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+
+# ---------- PyInstaller 构建产物 ----------
+build/
+dist/
+*.manifest
+
+# ---------- 运行时数据（含 Cookie，禁止提交） ----------
+data/
+release/
+
+# ---------- AI 模型（体积大，按 README 自行下载） ----------
+models/*/
+models/*.onnx
+
+# ---------- 二进制工具（ffmpeg 约 220MB，不随仓库分发） ----------
+bin/ffmpeg.exe
+bin/ffprobe.exe
+
+# ---------- 临时与系统文件 ----------
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# 本地调试用打包配置
+check.spec
+verify.spec
