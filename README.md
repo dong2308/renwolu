@@ -9,10 +9,9 @@
 可对直播间进行**实时转写**，并通过声纹识别只保留主播人声，过滤背景音乐与他人对话。
 不依赖任何第三方 Cookie 下发服务器，Cookie 由使用者自行填写。
 
-<!-- 建议在此处补充 2~3 张界面截图，例如：
 ![主界面](docs/screenshots/main.png)
 ![实时转写](docs/screenshots/transcribe.png)
--->
+![设置](docs/screenshots/settings.png)
 
 ## 目录
 
