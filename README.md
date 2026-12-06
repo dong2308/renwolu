@@ -1,5 +1,7 @@
 # 任我录
 
+[![最新版本](https://img.shields.io/github/v/release/dong2308/renwolu)](https://github.com/dong2308/renwolu/releases/latest)
+
 > 抖音 / 快手 / 虎牙 直播自动录制 + 直播间实时语音转写（AI 本地识别 · 声纹锁定主播）
 
 基于 PyQt5 的 Windows 桌面工具。开播自动录制、支持多任务并发与自动分段；内置本地 AI 语音识别，
