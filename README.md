@@ -60,7 +60,7 @@
 
 ## 下载与安装
 
-1. 打开本仓库的 **Releases** 页面，下载最新版 `任我录.exe`
+1. 打开本仓库的 **Releases** 页面，下载最新版 `RenWoLu-<版本号>.exe`
 2. 放到任意目录，双击运行（Windows 10 / 11 64 位，免安装）
 3. 首次运行会在程序目录生成 `data/`（配置、数据库、录制文件、转写文本）
 
@@ -197,7 +197,7 @@ python hex_live_rooms.py --db
 | `--no-filter` | 关闭声纹过滤，转写全部声音 |
 | `--keep` | 保留临时 wav 文件 |
 
-文本按房间保存到 `data/hex_rooms/<房间>.txt`，终端同时实时打印。该功能的打包版本为 `hex多房间转写.exe`（由 `hex转写.spec` 构建）。
+文本按房间保存到 `data/hex_rooms/<房间>.txt`，终端同时实时打印。该功能的打包版本为 `hex-multi-room-<版本号>.exe`（由 `hex转写.spec` 构建）。
 
 ## 从源码构建 EXE
 
